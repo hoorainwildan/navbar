@@ -1,0 +1,91 @@
+*{
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    display: flex;
+    background:#cdf0f8;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+.navbar{
+    width:85%;
+    height:60px;
+    background:#304357;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 25px;
+    border-radius:10px;
+    position:relative;    
+}
+
+.one{ 
+    top:50px; 
+}
+.two{
+     top:150px;
+     }
+.three{
+     top:250px;
+     }
+
+.logo{
+    color:white;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+.center{
+    position: absolute;
+    left: 40%;
+    display: flex;
+    gap: 20px;
+}
+
+.menu{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#cbd5e1;
+    font-size:14px;
+}
+.btn{
+    background: linear-gradient(45deg, #ffbe4e, #06b6d4);
+   color:#0f172a;
+   padding:8px 18px;
+   border: none; 
+   border-radius:20px;
+   cursor:pointer; 
+}
+
+.menu button{
+    padding:8px 18px;
+    border:none;
+    border-radius:20px;
+    background: linear-gradient(45deg, #ffbe4e, #06b6d4);
+    color:#0f172a;
+    cursor:pointer;
+}
+
+
+@media(max-width:768px){
+    .navbar{
+        flex-direction:column;
+        height:auto;
+        padding:15px;
+    }
+
+    .menu{
+        flex-direction:column;
+        gap:10px;
+    }
+}
